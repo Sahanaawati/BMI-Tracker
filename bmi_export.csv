@@ -1,0 +1,21 @@
+ID,Date,Name,Weight,Height,BMI,Category
+20,2026-03-20 09:56:49,Guest,50.0,1.23,33.05,Obese
+19,2026-03-20 09:37:00,Sanjana,80.0,1.89,22.4,Normal weight
+18,2026-03-19 19:33:44,Guest,56.0,1.57,22.72,Normal weight
+17,2026-03-19 19:33:22,Guest,80.0,1.57,32.46,Obese
+16,2026-03-19 19:07:48,Sumitra,80.0,4.58,3.81,Underweight
+15,2026-03-19 19:04:09,Guest,80.0,125.89,0.01,Underweight
+14,2026-03-19 18:52:56,Sneha,90.0,123.5,0.01,Underweight
+13,2026-03-18 23:08:22,Prajwal BM,80.0,14.73,0.37,Underweight
+12,2026-03-18 22:49:50,Prajwal BM,80.0,14.73,0.37,Underweight
+11,2026-03-18 22:49:46,Prajwal BM,80.0,14.73,0.37,Underweight
+10,2026-03-18 21:11:09,Deepti,55.0,1.74,18.17,Underweight
+9,2026-03-18 21:11:01,Deepti,56.0,1.74,18.5,Normal weight
+8,2026-03-18 21:10:56,Deepti,57.0,1.74,18.83,Normal weight
+7,2026-03-18 21:10:50,Deepti,58.0,1.74,19.16,Normal weight
+6,2026-03-18 21:10:42,Deepti,60.0,1.74,19.82,Normal weight
+5,2026-03-18 21:10:29,Deepti,55.0,1.74,18.17,Underweight
+4,2026-03-18 21:10:10,Deepti,50.0,1.74,16.51,Underweight
+3,2026-03-18 21:06:07,Deepti,50.0,5.7,1.54,Underweight
+2,2026-03-18 21:04:27,Sahana,49.89,5.7,1.54,Underweight
+1,2026-03-18 20:56:20,Sahana,45.0,6.0,1.25,Underweight

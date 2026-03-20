@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Database
+*.db
+
+# Virtual Environment
+venv/
+.venv/
